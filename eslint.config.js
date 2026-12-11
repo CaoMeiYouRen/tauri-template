@@ -3,12 +3,9 @@ import { defineConfig } from 'eslint/config'
 import cmyr from 'eslint-config-cmyr/vue'
 
 export default defineConfig([
-    cmyr,
     {
-        rules: {
-        },
         ignores: [
-            'src-tauri/**/**',
+            'src-tauri/**',
             '**/target/**',
             '**/releases/**',
             '**/dist/**',
@@ -16,4 +13,5 @@ export default defineConfig([
             '**/out/**',
         ],
     },
+    cmyr,
 ])
